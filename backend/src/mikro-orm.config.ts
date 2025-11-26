@@ -24,7 +24,7 @@ const mconfig: Options = {
   // },
 
   host: process.env.DATABASE_HOST || "localhost",
-  dbName: 'starterpack',
+  dbName: 'todo',
   port: Number(process.env.DATABASE_PORT),
   user: process.env.DATABASE_USER,
   //@ts-ignore

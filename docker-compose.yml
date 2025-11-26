@@ -7,7 +7,7 @@ services:
       target: development
       #command: npm run start-watch
     environment: 
-      - DATABASE_DB=tidytraining
+      - DATABASE_DB=todo
       - DATABASE_USER=root
       - DATABASE_PASSWORD=/run/secrets/db-password
       - DATABASE_HOST=database
@@ -41,7 +41,7 @@ services:
     networks:
       - private
     environment:
-      - MYSQL_DATABASE=starterpack
+      - MYSQL_DATABASE=todo
       - MYSQL_ROOT_PASSWORD_FILE=/run/secrets/db-password
   frontend: 
     build:

@@ -13,11 +13,11 @@
     "dev": "nodemon --watch 'src/**/*.ts' --exec 'ts-node' src/server.ts",
     "dev2": "nodemon --watch 'src/**/*.ts' --exec 'node --loader ts-node/esm' src/server.ts",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "create-migrations": "docker exec -it react-express-mariadb-docker-starter-backend-1 sh -c 'npm run build && npx mikro-orm migration:create'",
-    "pull-migrations": "docker cp react-express-mariadb-docker-starter-backend-1:/code/migrations/. ./src/migrations/.",
-    "play-migrations": "docker exec -it react-express-mariadb-docker-starter-backend-1 sh -c 'npx mikro-orm migration:up'",
-    "reverse-migrations": "docker exec -it react-express-mariadb-docker-starter-backend-1 sh -c 'npx mikro-orm migration:down'",
-    "mariadb": "docker exec -it react-express-mariadb-docker-starter-database-1 sh -c 'mariadb -u root -p starterpack'"
+    "create-migrations": "docker exec -it todo-qa-backend-1 sh -c 'npm run build && npx mikro-orm migration:create'",
+    "pull-migrations": "docker cp todo-qa-backend-1:/code/migrations/. ./src/migrations/.",
+    "play-migrations": "docker exec -it todo-qa-backend-1 sh -c 'npx mikro-orm migration:up'",
+    "reverse-migrations": "docker exec -it todo-qa-backend-1 sh -c 'npx mikro-orm migration:down'",
+    "mariadb": "docker exec -it todo-qa-database-1 sh -c 'mariadb -u root -p todo'"
   },
   "keywords": [],
   "author": "",
